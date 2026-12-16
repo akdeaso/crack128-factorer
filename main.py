@@ -7,7 +7,7 @@ def jacobi(a,n):
  while a:
   while a%2==0:
    a//=2
-   if n%8 in (3,5):r=-r
+   if n&7 in (3,5):r=-r
   a,n=n,a
   if a%4==3 and n%4==3:r=-r
   a%=n
